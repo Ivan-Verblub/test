@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
+	<ConfigVersions>
+		<Metadata name="Configuration.fourit_АРМ_закупщика" id="59b19dbf-2d39-4d93-9c9b-a0a3f92f25f6" configVersion="e146c649b1c23151320e47949d205bb73ba65acb"/>
+		<Metadata name="Language.Русский" id="0efbeeac-0e58-4417-8708-a61f49b5ee2b" configVersion="4607c8892b71dc871e91efb1aa1c823692b26cab"/>
+		<Metadata name="Role.АРМ_ОсновнаяРоль" id="ce028c4e-7f02-4e03-9b12-4cfe346f2cde" configVersion="8dc8367036fd814e09f29737ff8bc18572db5c57"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

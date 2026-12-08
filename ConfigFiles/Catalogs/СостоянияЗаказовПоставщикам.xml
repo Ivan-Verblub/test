@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Catalog uuid="5de1a696-19ce-45ee-9108-faf6f69a21ec">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.СостоянияЗаказовПоставщикам" category="Object">
+				<xr:TypeId>9a30cd69-b3d3-485b-a538-ff10921b8393</xr:TypeId>
+				<xr:ValueId>f14b461c-32f2-4a36-adaf-88145ca1d955</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.СостоянияЗаказовПоставщикам" category="Ref">
+				<xr:TypeId>cfb5d132-680f-4720-a0ed-ab0567005495</xr:TypeId>
+				<xr:ValueId>84e031ff-a0b8-4074-8aa0-f1a5ebe068d9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.СостоянияЗаказовПоставщикам" category="Selection">
+				<xr:TypeId>271e5a39-7a9b-4175-9093-4e1a286baca5</xr:TypeId>
+				<xr:ValueId>37c03e3c-e5f2-471b-bf68-4dfdc74b49e2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.СостоянияЗаказовПоставщикам" category="List">
+				<xr:TypeId>bd552c13-9d61-4da7-b5c2-cc849bc3dd7e</xr:TypeId>
+				<xr:ValueId>80139b85-7b55-4b5a-9470-52f19b84ad8c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.СостоянияЗаказовПоставщикам" category="Manager">
+				<xr:TypeId>11be413b-0e69-4f30-9b5f-3b88cb20ba1f</xr:TypeId>
+				<xr:ValueId>6632d322-eac0-4201-9005-6bac4a4fd422</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СостоянияЗаказовПоставщикам</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>657f3a45-dced-4278-8cfb-c2c86471b043</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>
